@@ -1,0 +1,7 @@
+{
+  "name": "saude-em-dia",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
